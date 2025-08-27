@@ -28,7 +28,7 @@ These exceptions apply only if specifically approved by the instructor.
 
 ## Consequences
 
-Misuse of AI is considered academic dishonesty. Violations will result in:
+This policy aligns with Wake Tech’s Academic Integrity guidelines and our department’s standards for ethical technology use. Misuse of AI is considered academic dishonesty. Violations will result in:
 
 - A zero for the assignment  
 - Further disciplinary action under academic integrity policies  
