@@ -1,4 +1,4 @@
-# Java I Style Guidelines
+# Java Style Guidelines
 
 ## 1. File Header
 
